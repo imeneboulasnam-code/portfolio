@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Imene Boulasnam — Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="glow" aria-hidden="true"></div>
+<div class="wrap">
+  <nav aria-label="Main">
+    <a class="logo" href="#top">Imene B.</a>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#work">Work</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <header class="hero" id="top">
+    <div>
+      <h1><span>Imene</span><span>Boulasnam</span></h1>
+      <p class="lead">Software engineer building fast, accessible interfaces with clean HTML and CSS.</p>
+      <div class="btns">
+        <a class="btn main" href="#work">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+    <div class="play" aria-label="Interactive CSS demo">
+      <div class="bar" aria-hidden="true"><i></i><i></i><i></i></div>
+      <div class="stage"><div class="demo" id="demo">Hello</div></div>
+      <pre><b>.card</b> {
+  border-radius: <b id="val">24px</b>;
+}</pre>
+      <label class="ctl">Try it <input id="rng" type="range" min="0" max="75" value="24" aria-label="Border radius"></label>
+    </div>
+  </header>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="track">
+      <span>HTML5</span><span>CSS3</span><span>Responsive</span><span>Accessibility</span><span>Flexbox</span><span>Grid</span><span>Git</span><span>JavaScript</span>
+      <span>HTML5</span><span>CSS3</span><span>Responsive</span><span>Accessibility</span><span>Flexbox</span><span>Grid</span><span>Git</span><span>JavaScript</span>
+    </div>
+  </div>
+
+  <section id="about">
+    <h2>About me</h2>
+    <div class="about">
+      <figure class="photo">
+        <span class="initials" aria-hidden="true">IB</span>
+        <img src="photo.jpg" alt="Portrait of Imene Boulasnam" onerror="this.remove()">
+      </figure>
+      <div>
+        <p>I’m Imene, a software engineer who cares about how things look and how they work. I turn ideas into clear, responsive pages that load quickly and feel good to use.</p>
+        <p>I like solid foundations: semantic HTML, well-organised CSS, and code that other developers enjoy reading.</p>
+      </div>
+      <ul class="skills" aria-label="Skills">
+        <li>HTML5</li><li>CSS3</li><li>Responsive design</li><li>Accessibility</li><li>Flexbox &amp; Grid</li><li>Git</li><li>JavaScript</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="work">
+    <h2>Selected work</h2>
+    <div class="projects">
+      <article class="proj">
+        <h3>Studio website</h3>
+        <p>A responsive showcase site for a small creative studio, built with semantic HTML and a custom CSS design system.</p>
+        <a href="#" aria-label="View Studio website project">View project</a>
+      </article>
+      <article class="proj">
+        <h3>Admin dashboard</h3>
+        <p>A data-heavy dashboard with a clear layout, keyboard navigation, and light and dark themes.</p>
+        <a href="#" aria-label="View Admin dashboard project">View project</a>
+      </article>
+      <article class="proj">
+        <h3>CSS component kit</h3>
+        <p>A small library of reusable buttons, forms, and cards, documented with live examples.</p>
+        <a href="#" aria-label="View CSS component kit project">View project</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Let’s work together</h2>
+    <a class="mail" href="mailto:imeneboulasnam@gmail.com">imeneboulasnam@gmail.com</a>
+    <div class="links">
+      <a href="#">GitHub</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </section>
+
+  <footer>© 2026 Imene Boulasnam</footer>
+</div>
+<script>
+(function(){
+  var r=document.getElementById('rng'),d=document.getElementById('demo'),v=document.getElementById('val');
+  r.addEventListener('input',function(){
+    d.style.setProperty('--r',r.value+'px');
+    d.style.borderRadius=r.value+'px';
+    v.textContent=r.value+'px';
+  });
+})();
+</script>
+</body>
+</html>
